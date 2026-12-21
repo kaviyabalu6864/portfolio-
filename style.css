@@ -1,0 +1,172 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Navigation */
+header {
+    background-color: #222222;
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: rgb(185, 30, 30);
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* Home */
+#home {
+    background: linear-gradient(120deg, #2564eb3a, #111827);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 120px 20px;
+}
+
+#home h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+#home span {
+    color: orange;
+}
+
+#home p {
+    margin: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: orange;
+    color: rgba(0, 0, 0, 0.767);
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Common Sections */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+section h1 {
+    color: #25eb56;
+    margin-bottom: 25px;
+}
+
+/* Skills */
+.skill-box {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill-box div {
+    background: rgb(255, 255, 255);
+    padding: 25px;
+    width: 150px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #0002;
+}
+
+/* Projects */
+.project-box {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project {
+    background: rgb(255, 255, 255);
+    width: 250px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #0002;
+}
+
+.project h3 {
+    color: #c75019;
+    margin-bottom: 10px;
+}
+
+/* Contact */
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 100px;
+}
+
+button {
+    background: #eb8525;
+    color: white;
+    padding: 12px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #1e40af3d;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: rgba(255, 255, 255, 0.308);
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #home h1 {
+        font-size: 28px;
+    }
+}
